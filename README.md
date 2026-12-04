@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Faham Hussain Khan 👋
 
-<!--
-**fahamhussainkhan-max/fahamhussainkhan-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### DCST Student | Web Developer
 
-Here are some ideas to get you started:
+I'm a Computer Science and Technology student interested in building
+modern, responsive and practical web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Tech Stack
+- JavaScript
+- React.js
+- Next.js
+- HTML & CSS
+- Tailwind CSS
+- Supabase
+- PostgreSQL
+
+### 🚀 Featured Projects
+
+**1. Infinity Store**
+A full-stack e-commerce project with product management,
+database integration and an admin panel.
+
+Live: https://infinitystore-xi.vercel.app/
+
+**2. Sungava Resort & Spa**
+A website project for a resort and hospitality business.
+
+Live: https://sungava-resort-spa.ai.studio/
+
+### 🎯 Currently
+- Improving my full-stack development skills
+- Learning through practical projects
+- Looking for an industrial training opportunity
+
+### 📫 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/faham-hussain-khan-99b49442a/
+- GitHub: https://github.com/fahamhussainkhan-max
+- Email: fahamhussainkhan@gmail.com
+-
